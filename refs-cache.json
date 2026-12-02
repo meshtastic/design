@@ -781,7 +781,7 @@
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
   "state": "open",
-  "title": "build(deps): Compose Multiplatform 1.13.0-rc01 with Material3 and adaptive",
+  "title": "build(deps): Compose Multiplatform 1.13.0 with Material3 and adaptive",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8130"
  },
