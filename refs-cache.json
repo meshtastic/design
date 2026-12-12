@@ -861,6 +861,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8498"
  },
+ "meshtastic/Meshtastic-Android#8507": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(node): band the VOC and NOx indexes to design#53",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8507"
+ },
  "meshtastic/Meshtastic-Apple#1486": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Apple",
