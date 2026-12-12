@@ -249,7 +249,7 @@
   "assigned": false,
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
-  "state": "open",
+  "state": "completed",
   "title": "Align channel QR share/import contract with design #128",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/6324"
