@@ -898,7 +898,7 @@
   "assigned": false,
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
-  "state": "open",
+  "state": "not_planned",
   "title": "[ALIGNMENT]: Text-only Mesh Beacon, message of the day (design#188)",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8530"
