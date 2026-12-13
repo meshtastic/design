@@ -853,6 +853,14 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8303"
  },
+ "meshtastic/Meshtastic-Android#8445": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(connections): label the firmware notice's button Update",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8445"
+ },
  "meshtastic/Meshtastic-Android#8498": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
@@ -868,6 +876,33 @@
   "title": "feat(node): band the VOC and NOx indexes to design#53",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8507"
+ },
+ "meshtastic/Meshtastic-Android#8529": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "[ALIGNMENT]: Mesh Beacon offers the radio's custom LoRa settings (design#187)",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8529"
+ },
+ "meshtastic/Meshtastic-Android#8530": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "[ALIGNMENT]: Text-only Mesh Beacon, message of the day (design#188)",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8530"
+ },
+ "meshtastic/Meshtastic-Android#8531": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "[ALIGNMENT]: Local-only waypoints and position privacy zones (design#190)",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8531"
  },
  "meshtastic/Meshtastic-Apple#1486": {
   "renamedFrom": null,
