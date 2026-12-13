@@ -329,6 +329,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/6958"
  },
+ "meshtastic/Meshtastic-Android#6987": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(debug): live device screen mirror with remote control (protobufs #1054)",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/6987"
+ },
  "meshtastic/Meshtastic-Android#7047": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
@@ -494,6 +502,14 @@
   "title": "feat(nodes): local display names",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/7763"
+ },
+ "meshtastic/Meshtastic-Android#7880": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "fix(mirror): forward taps to MUI devices without a touch panel",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/7880"
  },
  "meshtastic/Meshtastic-Android#7940": {
   "assigned": false,
@@ -736,6 +752,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8068"
  },
+ "meshtastic/Meshtastic-Android#8070": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "docs(user): note what screen mirroring needs",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8070"
+ },
  "meshtastic/Meshtastic-Android#8071": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
@@ -853,6 +877,14 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8303"
  },
+ "meshtastic/Meshtastic-Android#8312": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "refactor(display): use the SDK display image in the mirror",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8312"
+ },
  "meshtastic/Meshtastic-Android#8348": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
@@ -925,7 +957,7 @@
   "assigned": false,
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
-  "state": "open",
+  "state": "completed",
   "title": "[ALIGNMENT]: Licensed-mode copy on callsign binding and replay (design#122)",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8533"
@@ -1343,6 +1375,15 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/2710"
  },
+ "meshtastic/Meshtastic-Apple#2719": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "completed",
+  "title": "Show the connected radio's live screen and control it from the app",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/2719"
+ },
  "meshtastic/Meshtastic-Apple#2720": {
   "assigned": false,
   "renamedFrom": null,
@@ -1351,6 +1392,30 @@
   "title": "Show the radio's live screen on its 3D model",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/2720"
+ },
+ "meshtastic/Meshtastic-Apple#2760": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "Update protobufs for screen mirroring and save the radio's display info",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2760"
+ },
+ "meshtastic/Meshtastic-Apple#2761": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "Show the connected radio's screen live in the app",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2761"
+ },
+ "meshtastic/Meshtastic-Apple#2769": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "Press the connected radio's buttons from the Device Screen view",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2769"
  },
  "meshtastic/Meshtastic-Apple#2870": {
   "renamedFrom": null,
@@ -1608,6 +1673,14 @@
   "title": "Add a Telemetry widget with a page button on the large size",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2997"
+ },
+ "meshtastic/Meshtastic-Apple#3030": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "docs(user): note what screen mirroring needs",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/3030"
  },
  "meshtastic/Meshtastic-Apple#3031": {
   "assigned": false,
@@ -1953,6 +2026,14 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/device-ui/issues/387"
  },
+ "meshtastic/device-ui#394": {
+  "renamedFrom": null,
+  "repo": "meshtastic/device-ui",
+  "state": "merged",
+  "title": "feat(graphics): DisplayMirror for screen mirroring and remote input",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/device-ui/pull/394"
+ },
  "meshtastic/device-ui#402": {
   "assigned": false,
   "renamedFrom": null,
@@ -2066,6 +2147,14 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/firmware/issues/11516"
  },
+ "meshtastic/firmware#11681": {
+  "renamedFrom": null,
+  "repo": "meshtastic/firmware",
+  "state": "merged",
+  "title": "feat(screen): stream the display framebuffer to local clients (DisplayFrame mirroring)",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/firmware/pull/11681"
+ },
  "meshtastic/firmware#11745": {
   "assigned": true,
   "renamedFrom": null,
@@ -2114,6 +2203,14 @@
   "title": "Report the nRF52 bootloader version in DeviceMetadata",
   "type": "PR",
   "url": "https://github.com/meshtastic/firmware/pull/12329"
+ },
+ "meshtastic/firmware#12361": {
+  "renamedFrom": null,
+  "repo": "meshtastic/firmware",
+  "state": "open",
+  "title": "Mirror InkHUD displays and accept remote input",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/firmware/pull/12361"
  },
  "meshtastic/firmware#12561": {
   "renamedFrom": null,
@@ -2176,6 +2273,22 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/meshtastic/issues/2649"
  },
+ "meshtastic/meshtastic-mcp#113": {
+  "renamedFrom": null,
+  "repo": "meshtastic/meshtastic-mcp",
+  "state": "merged",
+  "title": "feat(display): drive the UI against a live mirror, wake for captures, report DisplayInfo",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/meshtastic-mcp/pull/113"
+ },
+ "meshtastic/meshtastic-mcp#78": {
+  "renamedFrom": null,
+  "repo": "meshtastic/meshtastic-mcp",
+  "state": "merged",
+  "title": "feat(display): capture the device's own screen with capture_display",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/meshtastic-mcp/pull/78"
+ },
  "meshtastic/meshtastic-site-planner#70": {
   "renamedFrom": null,
   "repo": "meshtastic/meshtastic-site-planner",
@@ -2207,6 +2320,14 @@
   "title": "feat: native coverage bridge + full flat query contract for the app hand-off",
   "type": "PR",
   "url": "https://github.com/meshtastic/meshtastic-site-planner/pull/74"
+ },
+ "meshtastic/protobufs#1054": {
+  "renamedFrom": null,
+  "repo": "meshtastic/protobufs",
+  "state": "merged",
+  "title": "Add DisplayFrame/DisplayPalette screen mirroring and DisplayInfo device metadata",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/protobufs/pull/1054"
  },
  "meshtastic/protobufs#1060": {
   "assigned": false,
@@ -2374,6 +2495,15 @@
   "title": "Accept connect links in the connect flow",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/web/issues/1498"
+ },
+ "meshtastic/web#224": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/web",
+  "state": "completed",
+  "title": "Virtual screen and buttons in the web browser ",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/web/issues/224"
  },
  "meshtastic/web#588": {
   "assigned": false,
