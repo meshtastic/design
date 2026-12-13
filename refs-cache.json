@@ -853,6 +853,14 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8303"
  },
+ "meshtastic/Meshtastic-Android#8348": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "chore(deps): update Compose Multiplatform to 1.13.0 and pin the maplibre snapshot",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8348"
+ },
  "meshtastic/Meshtastic-Android#8445": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
@@ -903,6 +911,33 @@
   "title": "[ALIGNMENT]: Local-only waypoints and position privacy zones (design#190)",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8531"
+ },
+ "meshtastic/Meshtastic-Android#8532": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "[ALIGNMENT]: Include the QR image in contact and channel link shares (design#153)",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8532"
+ },
+ "meshtastic/Meshtastic-Android#8533": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "[ALIGNMENT]: Licensed-mode copy on callsign binding and replay (design#122)",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8533"
+ },
+ "meshtastic/Meshtastic-Android#8534": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "[ALIGNMENT]: Adopt Material 3 Expressive components (design#189)",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8534"
  },
  "meshtastic/Meshtastic-Apple#1486": {
   "renamedFrom": null,
