@@ -921,7 +921,7 @@
   "assigned": false,
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
-  "state": "completed",
+  "state": "not_planned",
   "title": "[ALIGNMENT]: Mesh Beacon offers the radio's custom LoRa settings (design#187)",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8529"
@@ -1725,6 +1725,15 @@
   "title": "Print a connect label for the connected radio on a Niimbot label printer",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/3118"
+ },
+ "meshtastic/Meshtastic-Apple#3225": {
+  "assigned": false,
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "open",
+  "title": "[ALIGNMENT]: Block Mesh Beacon broadcast on custom LoRa settings (design#187)",
+  "type": "ISSUE",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/3225"
  },
  "meshtastic/api#154": {
   "renamedFrom": null,
