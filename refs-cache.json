@@ -1730,7 +1730,7 @@
   "assigned": false,
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Apple",
-  "state": "open",
+  "state": "not_planned",
   "title": "[ALIGNMENT]: Block Mesh Beacon broadcast on custom LoRa settings (design#187)",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/3225"
