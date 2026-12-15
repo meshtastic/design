@@ -2379,6 +2379,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/protobufs/pull/892"
  },
+ "meshtastic/protobufs#937": {
+  "renamedFrom": null,
+  "repo": "meshtastic/protobufs",
+  "state": "open",
+  "title": "fix battery_level",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/protobufs/pull/937"
+ },
  "meshtastic/protobufs#982": {
   "assigned": true,
   "renamedFrom": null,
