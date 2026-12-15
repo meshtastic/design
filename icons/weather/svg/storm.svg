@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img" aria-label="storm">
+  <circle cx="9.84" cy="5.456" r="3.8" fill="currentColor"/>
+  <circle cx="15.008" cy="6.52" r="2.888" fill="currentColor"/>
+  <circle cx="7.104" cy="7.432" r="2.584" fill="currentColor"/>
+  <rect x="6.8" y="6.976" width="8.968" height="3.8" rx="1.9" fill="currentColor"/>
+  <polygon points="13.2,12.4 8.6,12.4 6.6,18 10,18 8.8,23.2 15.4,16.4 11.4,16.4" fill="currentColor"/>
+</svg>

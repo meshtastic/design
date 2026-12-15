@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img" aria-label="gauge">
+  <path d="M 4.10658 17.273 A 8.4 8.4 0 1 1 19.8934 17.273" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+  <polyline points="12,14.4 15.4,10.4" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="14.4" r="2.1" fill="currentColor"/>
+</svg>

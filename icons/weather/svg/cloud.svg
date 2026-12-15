@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img" aria-label="cloud">
+  <circle cx="11.2" cy="13.6" r="5" fill="currentColor"/>
+  <circle cx="18" cy="15" r="3.8" fill="currentColor"/>
+  <circle cx="7.6" cy="16.2" r="3.4" fill="currentColor"/>
+  <rect x="7.2" y="15.6" width="11.8" height="5" rx="2.5" fill="currentColor"/>
+</svg>

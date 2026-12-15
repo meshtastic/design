@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img" aria-label="cloud sun">
+  <mask id="cloud_sun-m" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="black"/>
+    <circle cx="8.6" cy="8" r="3.5" fill="white"/>
+    <polyline points="3.7,8 1.6,8" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="5.13518,4.53518 3.65025,3.05025" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="8.6,3.1 8.6,1" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="12.0648,4.53518 13.5497,3.05025" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="11.4" cy="15.6" r="5.8" fill="black"/>
+    <circle cx="16.6" cy="16.6" r="4.5" fill="black"/>
+    <circle cx="7.2" cy="17.2" r="4.1" fill="black"/>
+    <rect x="6.1" y="15.5" width="12.2" height="6.8" rx="3.4" fill="black"/>
+    <circle cx="11.4" cy="15.6" r="4.6" fill="white"/>
+    <circle cx="16.6" cy="16.6" r="3.4" fill="white"/>
+    <circle cx="7.2" cy="17.2" r="3" fill="white"/>
+    <rect x="7.2" y="16.6" width="10" height="4.6" rx="2.3" fill="white"/>
+  </mask>
+  <rect width="24" height="24" fill="currentColor" mask="url(#cloud_sun-m)"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img" aria-label="thermometer">
+  <mask id="thermometer-m" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="black"/>
+    <rect x="9.4" y="1.6" width="5.2" height="15" rx="2.6" fill="white"/>
+    <circle cx="12" cy="18" r="4.6" fill="white"/>
+    <rect x="11" y="3.6" width="2" height="14" rx="1" fill="black"/>
+    <rect x="11" y="9" width="2" height="8.6" rx="1" fill="white"/>
+    <circle cx="12" cy="18" r="2.6" fill="white"/>
+    <rect x="16" y="5.4" width="3.6" height="1.6" rx="0.8" fill="white"/>
+    <rect x="16" y="9.2" width="3.6" height="1.6" rx="0.8" fill="white"/>
+    <rect x="16" y="13" width="3.6" height="1.6" rx="0.8" fill="white"/>
+  </mask>
+  <rect width="24" height="24" fill="currentColor" mask="url(#thermometer-m)"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img" aria-label="rain">
+  <circle cx="10.34" cy="9.916" r="4.3" fill="currentColor"/>
+  <circle cx="16.188" cy="11.12" r="3.268" fill="currentColor"/>
+  <circle cx="7.244" cy="12.152" r="2.924" fill="currentColor"/>
+  <rect x="6.9" y="11.636" width="10.148" height="4.3" rx="2.15" fill="currentColor"/>
+  <polyline points="8.2,16.6 6.8,20.6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="12.4,17.4 11,21.4" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="16.6,16.6 15.2,20.6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img" aria-label="snow">
+  <circle cx="10.34" cy="9.916" r="4.3" fill="currentColor"/>
+  <circle cx="16.188" cy="11.12" r="3.268" fill="currentColor"/>
+  <circle cx="7.244" cy="12.152" r="2.924" fill="currentColor"/>
+  <rect x="6.9" y="11.636" width="10.148" height="4.3" rx="2.15" fill="currentColor"/>
+  <circle cx="8" cy="18.2" r="1.6" fill="currentColor"/>
+  <circle cx="12.4" cy="19.6" r="1.6" fill="currentColor"/>
+  <circle cx="16.8" cy="18.2" r="1.6" fill="currentColor"/>
+</svg>
