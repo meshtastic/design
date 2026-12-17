@@ -67,6 +67,28 @@ class TestPlatformAttribution(unittest.TestCase):
         self.assertEqual(normalize_platform("MUI", CFG)[0], "mui")
         self.assertEqual(normalize_platform("Apple", CFG)[0], "apple")
 
+    def test_web_flasher_is_not_the_web_client(self):
+        """#196 tracks the Web Flasher next to a Web row marked out of scope.
+
+        "Web Flasher" used to prefix-match the web alias, which filed an open row
+        under the web client and outweighed its out-of-scope row.
+        """
+        rows = rows_for(196)
+        flasher = [r for r in rows
+                   if any(ref["repo"] == "meshtastic/web-flasher" for ref in r["refs"])]
+        self.assertEqual([r["platform"] for r in flasher], ["flasher"])
+        web = [r for r in rows if r["platform"] == "web"]
+        self.assertTrue(web)
+        self.assertTrue(all(r["outOfScope"] for r in web))
+
+    def test_sdk_and_api_rows_map_to_platforms(self):
+        """#196 also tracks meshtastic-sdk and the api's eventFirmware manifest."""
+        rows = rows_for(196)
+        for prefix, platform in (("SDK", "sdk"), ("api", "api")):
+            with self.subTest(row=prefix):
+                self.assertEqual([r["platform"] for r in rows if r["text"].startswith(prefix)],
+                                 [platform])
+
     def test_ref_leading_rows_take_platform_from_repo(self):
         """#121 rows start with the link and carry no label."""
         rows = rows_for(121)

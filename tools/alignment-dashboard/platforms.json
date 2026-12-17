@@ -65,6 +65,30 @@
         "meshtastic/meshtastic-site-planner"
       ],
       "column": false
+    },
+    {
+      "id": "flasher",
+      "label": "Web Flasher",
+      "repos": [
+        "meshtastic/web-flasher"
+      ],
+      "column": false
+    },
+    {
+      "id": "sdk",
+      "label": "SDK",
+      "repos": [
+        "meshtastic/meshtastic-sdk"
+      ],
+      "column": false
+    },
+    {
+      "id": "api",
+      "label": "API",
+      "repos": [
+        "meshtastic/api"
+      ],
+      "column": false
     }
   ],
   "aliases": {
@@ -96,7 +120,17 @@
     "meshtastic apple": "apple",
     "meshtastic android": "android",
     "meshtastic firmware": "firmware",
-    "meshtastic-web": "web"
+    "meshtastic-web": "web",
+    "web flasher": "flasher",
+    "web-flasher": "flasher",
+    "meshtastic/web-flasher": "flasher",
+    "flasher": "flasher",
+    "sdk": "sdk",
+    "meshtastic-sdk": "sdk",
+    "meshtastic sdk": "sdk",
+    "api": "api",
+    "meshtastic/api": "api",
+    "meshtastic api": "api"
   },
   "repo_shorthand": {
     "Android": "Meshtastic-Android",
