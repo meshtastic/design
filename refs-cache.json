@@ -2229,6 +2229,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/firmware/pull/12561"
  },
+ "meshtastic/firmware#12717": {
+  "renamedFrom": null,
+  "repo": "meshtastic/firmware",
+  "state": "open",
+  "title": "Apply a flasher-written factory profile without rebuilding",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/firmware/pull/12717"
+ },
  "meshtastic/firmware#7236": {
   "assigned": false,
   "renamedFrom": null,
@@ -2370,6 +2378,14 @@
   "title": "feat(beacon): offer custom LoRa settings and an override frequency",
   "type": "PR",
   "url": "https://github.com/meshtastic/protobufs/pull/1206"
+ },
+ "meshtastic/protobufs#1234": {
+  "renamedFrom": null,
+  "repo": "meshtastic/protobufs",
+  "state": "open",
+  "title": "Add FactoryProfile for flasher-written factory defaults",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/protobufs/pull/1234"
  },
  "meshtastic/protobufs#892": {
   "renamedFrom": null,
@@ -2556,5 +2572,13 @@
   "title": "Add a maker tier to device selection",
   "type": "PR",
   "url": "https://github.com/meshtastic/web-flasher/pull/446"
+ },
+ "meshtastic/web-flasher#557": {
+  "renamedFrom": null,
+  "repo": "meshtastic/web-flasher",
+  "state": "open",
+  "title": "Flash stock firmware with custom settings (factory profile)",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/web-flasher/pull/557"
  }
 }
