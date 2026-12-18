@@ -686,6 +686,14 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/7985"
  },
+ "meshtastic/Meshtastic-Android#7987": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): stand the device model in the room on Android XR",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/7987"
+ },
  "meshtastic/Meshtastic-Android#7995": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
@@ -693,6 +701,14 @@
   "title": "fix(node): follow the design#53 telemetry display rules",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/7995"
+ },
+ "meshtastic/Meshtastic-Android#8001": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): map the terrain table with imagery, buildings, contours, routes and comets",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8001"
  },
  "meshtastic/Meshtastic-Android#8006": {
   "renamedFrom": null,
@@ -900,6 +916,14 @@
   "title": "feat(connections): label the firmware notice's button Update",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8445"
+ },
+ "meshtastic/Meshtastic-Android#8453": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): keep the terrain table's nodes live and show waypoints with their geofences",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8453"
  },
  "meshtastic/Meshtastic-Android#8498": {
   "renamedFrom": null,
@@ -1324,6 +1348,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2548"
  },
+ "meshtastic/Meshtastic-Apple#2595": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "Add a spatial map volume for Vision Pro",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2595"
+ },
  "meshtastic/Meshtastic-Apple#2604": {
   "assigned": false,
   "renamedFrom": null,
@@ -1332,6 +1364,14 @@
   "title": "\ud83d\ude80 [Feature Request]: Display Real Username in detail view when a Display Name is set",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/2604"
+ },
+ "meshtastic/Meshtastic-Apple#2627": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "Add the Hardware Showcase on Apple Vision Pro",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2627"
  },
  "meshtastic/Meshtastic-Apple#2649": {
   "renamedFrom": null,
@@ -1393,6 +1433,14 @@
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/issues/2720"
  },
+ "meshtastic/Meshtastic-Apple#2724": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "Add a cinema on Apple Vision Pro: the app on a screen in a search and rescue tent",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2724"
+ },
  "meshtastic/Meshtastic-Apple#2760": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Apple",
@@ -1432,6 +1480,14 @@
   "title": "Add a radio setup flow for region, preset and name",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2873"
+ },
+ "meshtastic/Meshtastic-Apple#2897": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Apple",
+  "state": "merged",
+  "title": "Show the connected radio's live screen on its model in the room",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Apple/pull/2897"
  },
  "meshtastic/Meshtastic-Apple#2903": {
   "renamedFrom": null,
