@@ -245,6 +245,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/6304"
  },
+ "meshtastic/Meshtastic-Android#6309": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "Add firmware update notice",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/6309"
+ },
  "meshtastic/Meshtastic-Android#6324": {
   "assigned": false,
   "renamedFrom": null,
@@ -286,6 +294,14 @@
   "title": "fix(ui): move event firmware branding off the app bar",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/6676"
+ },
+ "meshtastic/Meshtastic-Android#6721": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(settings): add About screen with hardware carousel and rename license screen to Acknowledgements",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/6721"
  },
  "meshtastic/Meshtastic-Android#6862": {
   "renamedFrom": null,
@@ -876,6 +892,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8298"
  },
+ "meshtastic/Meshtastic-Android#8299": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "fix(admin): send remote admin as signed plaintext from a licensed radio",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8299"
+ },
  "meshtastic/Meshtastic-Android#8300": {
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
@@ -908,6 +932,14 @@
   "title": "chore(deps): update Compose Multiplatform to 1.13.0 and pin the maplibre snapshot",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8348"
+ },
+ "meshtastic/Meshtastic-Android#8440": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(firmware): one plain update flow with stages, a checklist and details",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8440"
  },
  "meshtastic/Meshtastic-Android#8445": {
   "renamedFrom": null,
@@ -994,6 +1026,86 @@
   "title": "[ALIGNMENT]: Adopt Material 3 Expressive components (design#189)",
   "type": "ISSUE",
   "url": "https://github.com/meshtastic/Meshtastic-Android/issues/8534"
+ },
+ "meshtastic/Meshtastic-Android#8535": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(settings): explain callsign binding and signing limits in licensed mode",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8535"
+ },
+ "meshtastic/Meshtastic-Android#8538": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(share): attach the QR image to contact and channel link shares",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8538"
+ },
+ "meshtastic/Meshtastic-Android#8626": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "refactor(ui): take Material component defaults for shape, padding and size",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8626"
+ },
+ "meshtastic/Meshtastic-Android#8629": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "open",
+  "title": "feat(map): local-only waypoints and position privacy zones",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8629"
+ },
+ "meshtastic/Meshtastic-Android#8660": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): show cinema rooms as the Full Space environment",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8660"
+ },
+ "meshtastic/Meshtastic-Android#8665": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): drive the radio from the device model's live screen",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8665"
+ },
+ "meshtastic/Meshtastic-Android#8693": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): open a node's card and route picker from the table",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8693"
+ },
+ "meshtastic/Meshtastic-Android#8694": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): pulse live traffic across the terrain table",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8694"
+ },
+ "meshtastic/Meshtastic-Android#8707": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "feat(xr): the rest of the Android XR port",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8707"
+ },
+ "meshtastic/Meshtastic-Android#8881": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "fix(ui): use the dark green for text on light backgrounds",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8881"
  },
  "meshtastic/Meshtastic-Apple#1486": {
   "renamedFrom": null,
@@ -2277,6 +2389,14 @@
   "type": "PR",
   "url": "https://github.com/meshtastic/firmware/pull/12361"
  },
+ "meshtastic/firmware#12448": {
+  "renamedFrom": null,
+  "repo": "meshtastic/firmware",
+  "state": "open",
+  "title": "Authorize signed plaintext remote admin in licensed mode",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/firmware/pull/12448"
+ },
  "meshtastic/firmware#12561": {
   "renamedFrom": null,
   "repo": "meshtastic/firmware",
@@ -2284,6 +2404,14 @@
   "title": "feat(beacon): offer the radio's own custom LoRa settings",
   "type": "PR",
   "url": "https://github.com/meshtastic/firmware/pull/12561"
+ },
+ "meshtastic/firmware#12608": {
+  "renamedFrom": null,
+  "repo": "meshtastic/firmware",
+  "state": "open",
+  "title": "Local-only waypoints and position privacy zones",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/firmware/pull/12608"
  },
  "meshtastic/firmware#12717": {
   "renamedFrom": null,
@@ -2361,6 +2489,14 @@
   "title": "feat(display): capture the device's own screen with capture_display",
   "type": "PR",
   "url": "https://github.com/meshtastic/meshtastic-mcp/pull/78"
+ },
+ "meshtastic/meshtastic-sdk#387": {
+  "renamedFrom": null,
+  "repo": "meshtastic/meshtastic-sdk",
+  "state": "open",
+  "title": "feat(core): send a ClientHello before want_config_id",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/meshtastic-sdk/pull/387"
  },
  "meshtastic/meshtastic-site-planner#70": {
   "renamedFrom": null,
@@ -2442,6 +2578,14 @@
   "title": "Add PACKET_MEDIA_APP portnum (80) and PacketMedia message, starting with im4 images",
   "type": "PR",
   "url": "https://github.com/meshtastic/protobufs/pull/1213"
+ },
+ "meshtastic/protobufs#1233": {
+  "renamedFrom": null,
+  "repo": "meshtastic/protobufs",
+  "state": "open",
+  "title": "feat(mesh): add ClientHello, sent as ToRadio.client_hello",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/protobufs/pull/1233"
  },
  "meshtastic/protobufs#1234": {
   "renamedFrom": null,
