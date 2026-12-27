@@ -896,7 +896,7 @@
   "renamedFrom": null,
   "repo": "meshtastic/Meshtastic-Android",
   "state": "open",
-  "title": "fix(admin): send remote admin as signed plaintext from a licensed radio",
+  "title": "fix(messaging): send direct messages without PKI from a licensed radio",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8299"
  },
@@ -1106,6 +1106,30 @@
   "title": "fix(ui): use the dark green for text on light backgrounds",
   "type": "PR",
   "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8881"
+ },
+ "meshtastic/Meshtastic-Android#8917": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "fix(settings): keep the node's transparent mode on import",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8917"
+ },
+ "meshtastic/Meshtastic-Android#8918": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "fix(node): resume the live screen after a reconnect",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8918"
+ },
+ "meshtastic/Meshtastic-Android#8920": {
+  "renamedFrom": null,
+  "repo": "meshtastic/Meshtastic-Android",
+  "state": "merged",
+  "title": "fix(node): correct traceroute colors and battery readings",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/Meshtastic-Android/pull/8920"
  },
  "meshtastic/Meshtastic-Apple#1486": {
   "renamedFrom": null,
@@ -2497,6 +2521,14 @@
   "title": "feat(core): send a ClientHello before want_config_id",
   "type": "PR",
   "url": "https://github.com/meshtastic/meshtastic-sdk/pull/387"
+ },
+ "meshtastic/meshtastic-sdk#414": {
+  "renamedFrom": null,
+  "repo": "meshtastic/meshtastic-sdk",
+  "state": "open",
+  "title": "fix(core): send remote admin from a licensed node without PKI",
+  "type": "PR",
+  "url": "https://github.com/meshtastic/meshtastic-sdk/pull/414"
  },
  "meshtastic/meshtastic-site-planner#70": {
   "renamedFrom": null,
