@@ -2448,7 +2448,7 @@
  "meshtastic/firmware#12608": {
   "renamedFrom": null,
   "repo": "meshtastic/firmware",
-  "state": "open",
+  "state": "merged",
   "title": "Local-only waypoints and position privacy zones",
   "type": "PR",
   "url": "https://github.com/meshtastic/firmware/pull/12608"
